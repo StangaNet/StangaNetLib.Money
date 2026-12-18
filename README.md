@@ -2,7 +2,7 @@
 
 [![.NET CI](https://github.com/StangaNet/StangaNetLib.Money/actions/workflows/main.yml/badge.svg)](https://github.com/StangaNet/StangaNetLib.Money/actions/workflows/main.yml)
 ![NuGet](https://img.shields.io/badge/nuget-1.0.0-blue)
-![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%209.0%20%7C%2010.0-512BD4)
+![.NET](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-512BD4)
 
 Safe monetary primitives for .NET. Amounts live as **integer minor units** (cents) — never `float`/`double`. Failures surface as `Result` / `Result<T>` from [`StangaNetLib.Core`](https://github.com/StangaNet/StangaNetLib.Core).
 
@@ -13,6 +13,15 @@ Hosted on **GitHub Packages**:
 ```xml
 <PackageReference Include="StangaNetLib.Money" Version="1.0.0" />
 ```
+
+## Supported frameworks
+
+| Package version | Target frameworks | Status |
+|---|---|---|
+| 2.x | `net10.0`, `net11.0` | Active |
+| 1.x (last: 1.0.0) | `net8.0`, `net9.0`, `net10.0` | Deprecated — no further updates, including security fixes |
+
+.NET 8 and .NET 9 reached end of support on November 10, 2026. Projects that still target them can keep using `StangaNetLib.Money` 1.0.0; every new release targets .NET 10 and .NET 11 only.
 
 See [CHANGELOG.md](./CHANGELOG.md) for release history.
 
