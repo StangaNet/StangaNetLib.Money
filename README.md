@@ -1,7 +1,7 @@
 # StangaNetLib.Money
 
 [![.NET CI](https://github.com/StangaNet/StangaNetLib.Money/actions/workflows/main.yml/badge.svg)](https://github.com/StangaNet/StangaNetLib.Money/actions/workflows/main.yml)
-![NuGet](https://img.shields.io/badge/nuget-1.0.0-blue)
+![NuGet](https://img.shields.io/badge/nuget-2.0.0-blue)
 ![.NET](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-512BD4)
 
 Safe monetary primitives for .NET. Amounts live as **integer minor units** (cents) — never `float`/`double`. Failures surface as `Result` / `Result<T>` from [`StangaNetLib.Core`](https://github.com/StangaNet/StangaNetLib.Core).
@@ -11,7 +11,7 @@ Safe monetary primitives for .NET. Amounts live as **integer minor units** (cent
 Hosted on **GitHub Packages**:
 
 ```xml
-<PackageReference Include="StangaNetLib.Money" Version="1.0.0" />
+<PackageReference Include="StangaNetLib.Money" Version="2.0.0" />
 ```
 
 ## Supported frameworks

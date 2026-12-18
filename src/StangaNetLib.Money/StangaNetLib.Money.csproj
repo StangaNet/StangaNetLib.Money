@@ -3,7 +3,7 @@
     <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <AssemblyName>StangaNetLib.Money</AssemblyName>
     <RootNamespace>StangaNetLib.Money</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>2.0.0</Version>
     <Description>Safe monetary primitives for .NET: minor-unit (cents) Money value object with EUR-first arithmetic, allocate/split, parse/format. Depends on StangaNetLib.Core.</Description>
     <PackageTags>money;currency;eur;finance;valueobject;stanganet</PackageTags>
   </PropertyGroup>
