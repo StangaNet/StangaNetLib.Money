@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="StangaNetLib.Core" Version="1.0.1" />
+    <PackageVersion Include="StangaNetLib.Core" Version="2.0.0" />
   </ItemGroup>
   <ItemGroup>
     <PackageVersion Include="FluentAssertions" Version="8.12.0" />
