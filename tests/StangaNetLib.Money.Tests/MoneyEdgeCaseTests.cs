@@ -35,13 +35,15 @@ public class MoneyEdgeCaseTests
     }
 
     [Theory]
-    [InlineData(-12.34, -1234L)]
-    [InlineData(0.01, 1L)]
-    [InlineData(0.1, 10L)]
-    [InlineData(1000000, 100000000L)]
-    public void FromDecimal_ShouldHandleSignAndScale(double amount, long expected)
+    [InlineData("-12.34", -1234L)]
+    [InlineData("0.01", 1L)]
+    [InlineData("0.1", 10L)]
+    [InlineData("1000000", 100000000L)]
+    public void FromDecimal_ShouldHandleSignAndScale(string amount, long expected)
     {
-        var result = MoneyVo.FromDecimal((decimal)amount);
+        // Decimal literals cannot be attribute arguments; parse exact text instead of casting from double,
+        // whose conversion to decimal differs across runtimes (0.1d -> 0.10000000000000001m on .NET 11).
+        var result = MoneyVo.FromDecimal(decimal.Parse(amount, System.Globalization.CultureInfo.InvariantCulture));
 
         result.IsSuccess.Should().BeTrue();
         result.Value!.MinorUnits.Should().Be(expected);
